@@ -1,0 +1,30 @@
+{
+  "name": "town-kit",
+  "version": "1.0.0",
+  "description": "Make your own block town story Short with Claude Code. Street, day and night switch, six people, camera rides, words on the screen.",
+  "license": "MIT",
+  "author": "rogygt",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "picture": "node town/studio/make.mjs picture",
+    "sheet": "node town/studio/make.mjs sheet",
+    "video": "node town/studio/make.mjs video",
+    "cast": "node town/studio/make.mjs cast",
+    "voice": "node town/studio/make.mjs voice",
+    "check": "node town/studio/make.mjs check"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.532",
+    "@remotion/renderer": "4.0.532",
+    "@types/react": "19.2.7",
+    "@types/three": "0.170.0",
+    "@types/web": "0.0.166",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.532",
+    "three": "0.170.0",
+    "typescript": "5.9.3"
+  }
+}
